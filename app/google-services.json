@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "946089609203",
+    "project_id": "mediacatalogapp-ec8ec",
+    "storage_bucket": "mediacatalogapp-ec8ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946089609203:android:5208119abba09d3f72f486",
+        "android_client_info": {
+          "package_name": "com.example.mycatalogapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBNt5CsiPmt8NDs9o6UplVrnz--UX0j4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
