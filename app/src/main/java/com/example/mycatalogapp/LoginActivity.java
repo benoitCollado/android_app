@@ -29,21 +29,31 @@ public class LoginActivity extends AppCompatActivity {
     }
 
     void login() {
+        if(!email.getText().toString().isEmpty() || !password.getText().toString().isEmpty()){
         auth.signInWithEmailAndPassword(email.getText().toString(), password.getText().toString())
                 .addOnSuccessListener(a -> {
+
                     startActivity(new Intent(this, CatalogActivity.class));
                     finish();
                 })
                 .addOnFailureListener(e -> Toast.makeText(this, "Erreur: " + e.getMessage(), Toast.LENGTH_SHORT).show());
+        }else{
+            Toast.makeText(this, "Veuillez entrer un email ou un mot de passe", Toast.LENGTH_SHORT).show();
+        }
     }
 
     void register() {
-        auth.createUserWithEmailAndPassword(email.getText().toString(), password.getText().toString())
-                .addOnSuccessListener(a -> {
-                    startActivity(new Intent(this, CatalogActivity.class));
-                    finish();
-                })
-                .addOnFailureListener(e -> Toast.makeText(this, "Erreur: " + e.getMessage(), Toast.LENGTH_SHORT).show());
+        if (!email.getText().toString().isEmpty() || !password.getText().toString().isEmpty()) {
+            auth.createUserWithEmailAndPassword(email.getText().toString(), password.getText().toString())
+                    .addOnSuccessListener(a -> {
+                        startActivity(new Intent(this, CatalogActivity.class));
+                        finish();
+                    })
+                    .addOnFailureListener(e -> Toast.makeText(this, "Erreur: " + e.getMessage(), Toast.LENGTH_SHORT).show());
+
+        }else{
+            Toast.makeText(this, "Veuillez entrer un email ou un mot de passe", Toast.LENGTH_SHORT).show();
+        }
     }
 }
 
